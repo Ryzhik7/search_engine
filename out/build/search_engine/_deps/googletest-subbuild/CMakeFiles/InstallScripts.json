@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/develop/skillbox-projects/search_engine/out/build/search_engine/_deps/googletest-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

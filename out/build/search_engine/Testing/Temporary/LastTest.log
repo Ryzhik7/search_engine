@@ -1,0 +1,30 @@
+Start testing: Dec 13 07:45 RTZ 2 (çèìà)
+----------------------------------------------------------
+1/1 Testing: sample_test_case.sample_test
+1/1 Test: sample_test_case.sample_test
+Command: "C:/develop/skillbox-projects/search_engine/out/build/search_engine/tests/search_engine_tests.exe" "--gtest_filter=sample_test_case.sample_test" "--gtest_also_run_disabled_tests"
+Directory: C:/develop/skillbox-projects/search_engine/out/build/search_engine/tests
+"sample_test_case.sample_test" start time: Dec 13 07:45 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\develop\skillbox-projects\search_engine\out\build\search_engine\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = sample_test_case.sample_test
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from sample_test_case
+[ RUN      ] sample_test_case.sample_test
+[       OK ] sample_test_case.sample_test (0 ms)
+[----------] 1 test from sample_test_case (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"sample_test_case.sample_test" end time: Dec 13 07:45 RTZ 2 (çèìà)
+"sample_test_case.sample_test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 13 07:45 RTZ 2 (çèìà)
