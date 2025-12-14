@@ -3,10 +3,8 @@ project(search_engine VERSION 1.0)
 
 set(CMAKE_CXX_STANDARD 17)
 
-set(BUILD_CPR_TESTS OFF) 
-set(CMAKE_USE_OPENSSL OFF)
-set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}) 
-set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR})
+set(JSON_BuildTests OFF CACHE INTERNAL "")
+add_subdirectory(nlohmann_json)
 
 include(FetchContent)
 FetchContent_Declare(
@@ -16,13 +14,13 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(googletest)
 
-include(FetchContent)
-FetchContent_Declare(cpr GIT_REPOSITORY https://github.com/libcpr/cpr.git
-                         GIT_TAG 1.11.0)
-FetchContent_MakeAvailable(cpr)
-
 enable_testing()
 
 add_subdirectory(src)
 add_subdirectory(tests)
-target_link_libraries(search_engine PRIVATE cpr::cpr)
+
+file(COPY ${CMAKE_SOURCE_DIR}/config.json DESTINATION ${CMAKE_BINARY_DIR})
+file(COPY ${CMAKE_SOURCE_DIR}/requests.json DESTINATION ${CMAKE_BINARY_DIR})
+file(COPY ${CMAKE_SOURCE_DIR}/resources DESTINATION ${CMAKE_BINARY_DIR})
+
+target_link_libraries(search_engine PRIVATE nlohmann_json::nlohmann_json)

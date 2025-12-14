@@ -146,8 +146,6 @@ search_engine.exe: src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.obj
 search_engine.exe: src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.obj
 search_engine.exe: src/CMakeFiles/search_engine.dir/SearchServer.cpp.obj
 search_engine.exe: src/CMakeFiles/search_engine.dir/build.make
-search_engine.exe: _deps/cpr-build/cpr/libcpr.dll.a
-search_engine.exe: _deps/curl-build/lib/libcurl-d.dll.a
 search_engine.exe: src/CMakeFiles/search_engine.dir/linkLibs.rsp
 search_engine.exe: src/CMakeFiles/search_engine.dir/objects1.rsp
 search_engine.exe: src/CMakeFiles/search_engine.dir/link.txt

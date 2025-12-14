@@ -1,0 +1,1 @@
+C++ is a general-purpose programming language. It is widely used for system/software development and game programming.

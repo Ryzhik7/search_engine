@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"C:/develop/skillbox-projects/search_engine/out/build/search_engine/_deps/curl-subbuild/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

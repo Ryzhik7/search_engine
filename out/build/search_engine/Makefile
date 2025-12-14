@@ -96,7 +96,7 @@ rebuild_cache/fast: rebuild_cache
 
 # Special rule for the target list_install_components
 list_install_components:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Available install components are: \"Unspecified\" \"gmock\" \"gtest\""
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Available install components are: \"gmock\" \"gtest\""
 .PHONY : list_install_components
 
 # Special rule for the target list_install_components
@@ -223,71 +223,6 @@ gtest_main/fast:
 .PHONY : gtest_main/fast
 
 #=============================================================================
-# Target rules for targets named zlib
-
-# Build rule for target.
-zlib: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 zlib
-.PHONY : zlib
-
-# fast build rule for target.
-zlib/fast:
-	$(MAKE) $(MAKESILENT) -f _deps\zlib-build\CMakeFiles\zlib.dir\build.make _deps/zlib-build/CMakeFiles/zlib.dir/build
-.PHONY : zlib/fast
-
-#=============================================================================
-# Target rules for targets named curl_uninstall
-
-# Build rule for target.
-curl_uninstall: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 curl_uninstall
-.PHONY : curl_uninstall
-
-# fast build rule for target.
-curl_uninstall/fast:
-	$(MAKE) $(MAKESILENT) -f _deps\curl-build\CMakeFiles\curl_uninstall.dir\build.make _deps/curl-build/CMakeFiles/curl_uninstall.dir/build
-.PHONY : curl_uninstall/fast
-
-#=============================================================================
-# Target rules for targets named libcurl_object
-
-# Build rule for target.
-libcurl_object: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 libcurl_object
-.PHONY : libcurl_object
-
-# fast build rule for target.
-libcurl_object/fast:
-	$(MAKE) $(MAKESILENT) -f _deps\curl-build\lib\CMakeFiles\libcurl_object.dir\build.make _deps/curl-build/lib/CMakeFiles/libcurl_object.dir/build
-.PHONY : libcurl_object/fast
-
-#=============================================================================
-# Target rules for targets named libcurl_shared
-
-# Build rule for target.
-libcurl_shared: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 libcurl_shared
-.PHONY : libcurl_shared
-
-# fast build rule for target.
-libcurl_shared/fast:
-	$(MAKE) $(MAKESILENT) -f _deps\curl-build\lib\CMakeFiles\libcurl_shared.dir\build.make _deps/curl-build/lib/CMakeFiles/libcurl_shared.dir/build
-.PHONY : libcurl_shared/fast
-
-#=============================================================================
-# Target rules for targets named cpr
-
-# Build rule for target.
-cpr: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 cpr
-.PHONY : cpr
-
-# fast build rule for target.
-cpr/fast:
-	$(MAKE) $(MAKESILENT) -f _deps\cpr-build\cpr\CMakeFiles\cpr.dir\build.make _deps/cpr-build/cpr/CMakeFiles/cpr.dir/build
-.PHONY : cpr/fast
-
-#=============================================================================
 # Target rules for targets named search_engine
 
 # Build rule for target.
@@ -326,17 +261,12 @@ help:
 	@echo ... list_install_components
 	@echo ... rebuild_cache
 	@echo ... test
-	@echo ... curl_uninstall
-	@echo ... cpr
 	@echo ... gmock
 	@echo ... gmock_main
 	@echo ... gtest
 	@echo ... gtest_main
-	@echo ... libcurl_object
-	@echo ... libcurl_shared
 	@echo ... search_engine
 	@echo ... search_engine_tests
-	@echo ... zlib
 .PHONY : help
 
 

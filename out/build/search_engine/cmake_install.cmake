@@ -39,12 +39,12 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/develop/skillbox-projects/search_engine/out/build/search_engine/_deps/googletest-build/cmake_install.cmake")
+  include("C:/develop/skillbox-projects/search_engine/out/build/search_engine/nlohmann_json/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/develop/skillbox-projects/search_engine/out/build/search_engine/_deps/cpr-build/cmake_install.cmake")
+  include("C:/develop/skillbox-projects/search_engine/out/build/search_engine/_deps/googletest-build/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)

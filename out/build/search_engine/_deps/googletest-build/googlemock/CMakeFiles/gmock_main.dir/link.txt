@@ -1,3 +1,2 @@
-"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\gmock_main.dir/objects.a
-C:\mingw64\bin\ar.exe qc CMakeFiles\gmock_main.dir/objects.a @CMakeFiles\gmock_main.dir\objects1.rsp
-C:\mingw64\bin\g++.exe -g -shared -o ..\..\..\bin\libgmock_main.dll -Wl,--out-implib,..\..\..\lib\libgmock_main.dll.a -Wl,--major-image-version,1,--minor-image-version,14 -Wl,--whole-archive CMakeFiles\gmock_main.dir/objects.a -Wl,--no-whole-archive @CMakeFiles\gmock_main.dir\linkLibs.rsp
+C:\mingw64\bin\ar.exe qc ..\..\..\lib\libgmock_main.a CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj
+C:\mingw64\bin\ranlib.exe ..\..\..\lib\libgmock_main.a
