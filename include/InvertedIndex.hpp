@@ -24,4 +24,5 @@ public:
 private:
     std::vector<std::string> docs;
     std::map<std::string, std::vector<Entry>> freq_dictionary;
+    void processDocument(size_t id, const std::string &path, std::vector<std::map<std::string, Entry>> &all_stream);
 };

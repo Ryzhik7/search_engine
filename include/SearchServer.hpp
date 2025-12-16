@@ -12,13 +12,20 @@ struct RelativeIndex
     }
 };
 
+struct WordInfo
+{
+    std::string word;
+    size_t total_count;
+    std::vector<Entry> entries;
+};
+
 class SearchServer
 {
 public:
     SearchServer(InvertedIndex &idx) : _index(idx) {};
 
-    std::vector<std::vector<RelativeIndex>> search(const std::vector<std::string> &queries_input);
+    std::vector<std::vector<RelativeIndex>> search(const std::vector<std::string> &queries_input, const int &max_size);
 
 private:
-    InvertedIndex _index;
+    InvertedIndex &_index;
 };
