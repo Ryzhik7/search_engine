@@ -171,6 +171,20 @@ depend:
 .PHONY : depend
 
 # Convenience name for target.
+src/CMakeFiles/search_engine_lib.dir/rule:
+	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 src/CMakeFiles/search_engine_lib.dir/rule
+.PHONY : src/CMakeFiles/search_engine_lib.dir/rule
+
+# Convenience name for target.
+search_engine_lib: src/CMakeFiles/search_engine_lib.dir/rule
+.PHONY : search_engine_lib
+
+# fast build rule for target.
+search_engine_lib/fast:
+	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine_lib.dir\build.make src/CMakeFiles/search_engine_lib.dir/build
+.PHONY : search_engine_lib/fast
+
+# Convenience name for target.
 src/CMakeFiles/search_engine.dir/rule:
 	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 src/CMakeFiles/search_engine.dir/rule
 .PHONY : src/CMakeFiles/search_engine.dir/rule
@@ -189,7 +203,7 @@ ConverterJSON.obj: ConverterJSON.cpp.obj
 
 # target to build an object file
 ConverterJSON.cpp.obj:
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine.dir\build.make src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.obj
+	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine_lib.dir\build.make src/CMakeFiles/search_engine_lib.dir/ConverterJSON.cpp.obj
 .PHONY : ConverterJSON.cpp.obj
 
 ConverterJSON.i: ConverterJSON.cpp.i
@@ -197,7 +211,7 @@ ConverterJSON.i: ConverterJSON.cpp.i
 
 # target to preprocess a source file
 ConverterJSON.cpp.i:
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine.dir\build.make src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.i
+	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine_lib.dir\build.make src/CMakeFiles/search_engine_lib.dir/ConverterJSON.cpp.i
 .PHONY : ConverterJSON.cpp.i
 
 ConverterJSON.s: ConverterJSON.cpp.s
@@ -205,7 +219,7 @@ ConverterJSON.s: ConverterJSON.cpp.s
 
 # target to generate assembly for a file
 ConverterJSON.cpp.s:
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine.dir\build.make src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.s
+	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine_lib.dir\build.make src/CMakeFiles/search_engine_lib.dir/ConverterJSON.cpp.s
 .PHONY : ConverterJSON.cpp.s
 
 InvertedIndex.obj: InvertedIndex.cpp.obj
@@ -213,7 +227,7 @@ InvertedIndex.obj: InvertedIndex.cpp.obj
 
 # target to build an object file
 InvertedIndex.cpp.obj:
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine.dir\build.make src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.obj
+	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine_lib.dir\build.make src/CMakeFiles/search_engine_lib.dir/InvertedIndex.cpp.obj
 .PHONY : InvertedIndex.cpp.obj
 
 InvertedIndex.i: InvertedIndex.cpp.i
@@ -221,7 +235,7 @@ InvertedIndex.i: InvertedIndex.cpp.i
 
 # target to preprocess a source file
 InvertedIndex.cpp.i:
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine.dir\build.make src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.i
+	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine_lib.dir\build.make src/CMakeFiles/search_engine_lib.dir/InvertedIndex.cpp.i
 .PHONY : InvertedIndex.cpp.i
 
 InvertedIndex.s: InvertedIndex.cpp.s
@@ -229,7 +243,7 @@ InvertedIndex.s: InvertedIndex.cpp.s
 
 # target to generate assembly for a file
 InvertedIndex.cpp.s:
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine.dir\build.make src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.s
+	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine_lib.dir\build.make src/CMakeFiles/search_engine_lib.dir/InvertedIndex.cpp.s
 .PHONY : InvertedIndex.cpp.s
 
 SearchServer.obj: SearchServer.cpp.obj
@@ -237,7 +251,7 @@ SearchServer.obj: SearchServer.cpp.obj
 
 # target to build an object file
 SearchServer.cpp.obj:
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine.dir\build.make src/CMakeFiles/search_engine.dir/SearchServer.cpp.obj
+	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine_lib.dir\build.make src/CMakeFiles/search_engine_lib.dir/SearchServer.cpp.obj
 .PHONY : SearchServer.cpp.obj
 
 SearchServer.i: SearchServer.cpp.i
@@ -245,7 +259,7 @@ SearchServer.i: SearchServer.cpp.i
 
 # target to preprocess a source file
 SearchServer.cpp.i:
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine.dir\build.make src/CMakeFiles/search_engine.dir/SearchServer.cpp.i
+	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine_lib.dir\build.make src/CMakeFiles/search_engine_lib.dir/SearchServer.cpp.i
 .PHONY : SearchServer.cpp.i
 
 SearchServer.s: SearchServer.cpp.s
@@ -253,7 +267,7 @@ SearchServer.s: SearchServer.cpp.s
 
 # target to generate assembly for a file
 SearchServer.cpp.s:
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine.dir\build.make src/CMakeFiles/search_engine.dir/SearchServer.cpp.s
+	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine && $(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine_lib.dir\build.make src/CMakeFiles/search_engine_lib.dir/SearchServer.cpp.s
 .PHONY : SearchServer.cpp.s
 
 main.obj: main.cpp.obj
@@ -294,6 +308,7 @@ help:
 	@echo ... rebuild_cache
 	@echo ... test
 	@echo ... search_engine
+	@echo ... search_engine_lib
 	@echo ... ConverterJSON.obj
 	@echo ... ConverterJSON.i
 	@echo ... ConverterJSON.s

@@ -24,5 +24,5 @@ public:
 private:
     std::vector<std::string> docs;
     std::map<std::string, std::vector<Entry>> freq_dictionary;
-    void processDocument(size_t id, const std::string &path, std::vector<std::map<std::string, Entry>> &all_stream);
+    void processDocument(size_t id, std::string file_text, std::vector<std::map<std::string, Entry>> &all_stream); // доп функция для проверки разных файлов в разных потоках
 };

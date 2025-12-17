@@ -1,1 +1,2 @@
-Machine learning is a subset of artificial intelligence that enables computers to learn from data.
+water water sugar milk a milk b milk c milk d milk e milk f
+juice water milk milk water juice sugar milk

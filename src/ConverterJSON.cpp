@@ -1,6 +1,8 @@
 #include <iostream>
 #include <fstream>
 #include <string>
+#include <sstream>
+#include <iomanip>
 #include "Version.hpp"
 #include "ConverterJSON.hpp"
 
@@ -18,7 +20,7 @@ std::vector<std::string> ConverterJSON::getTextDocuments()
     checkJsonKey(config_json, "config", "config file is empty.");
     checkJsonKey(config_json["config"], "name", "engine name not specified.");
 
-    std::cout << "Starting: " << config_json["config"]["name"] << std::endl;
+    std::cout << "Starting: " << config_json["config"]["name"] << std::endl; // стартуем с именем движка
 
     checkJsonKey(config_json["config"], "version", "config version not specified.");
 
@@ -27,10 +29,26 @@ std::vector<std::string> ConverterJSON::getTextDocuments()
 
     checkJsonKey(config_json, "files", "line files is empty.");
 
-    std::vector<std::string> paths;
+    std::vector<std::string> paths; // хранит пути к файлам
     for (auto &file : config_json["files"])
         paths.push_back(file.get<std::string>());
-    return paths;
+
+    std::vector<std::string> input_docs; // хранит текст файлов
+    for (auto &path : paths)
+    {
+        std::ifstream file(path);
+
+        if (!file.is_open()) // если файл не удалось открыть, то мы его пропускаем и переходим к следующему
+        {
+            std::cerr << "File not open\n";
+            continue;
+        }
+
+        std::stringstream buffer;
+        buffer << file.rdbuf();
+        input_docs.push_back(buffer.str());
+    }
+    return input_docs;
 }
 
 int ConverterJSON::getResponsesLimit()
@@ -58,7 +76,7 @@ std::vector<std::string> ConverterJSON::getRequests()
 
     checkJsonKey(requests_json, "requests", "requests file is empty.");
 
-    std::vector<std::string> requests_str;
+    std::vector<std::string> requests_str; // хранит строки всех запросов
 
     for (auto request : requests_json["requests"])
         requests_str.push_back(request.get<std::string>());
@@ -66,28 +84,26 @@ std::vector<std::string> ConverterJSON::getRequests()
     return requests_str;
 }
 
-void ConverterJSON::putAnswers(std::vector<std::vector<RelativeIndex>> answers)
+void ConverterJSON::putAnswers(std::vector<std::vector<RelativeIndex>> answers) // Формирует файл answers.json в соответствии с ТЗ
 {
     json answers_json;
     json requests_array;
     for (size_t i = 0; i < answers.size(); i++)
     {
-        json inner_array;
+        json inner_array = json::object({{"result", answers[i].empty() ? false : true}}); // значение result зависит от того пуст ли контейнер
 
-        if (answers[i].empty())
-            inner_array["result"] = "false";
-        else
+        if (!answers[i].empty())
         {
-            inner_array["result"] = "true";
             json values_array = json::array();
             for (auto &a : answers[i])
-            {
-                values_array.push_back({{{"docid", a.doc_id}, {"rank", a.rank}}});
-            }
+                values_array.push_back({{"docid", a.doc_id}, {"rank", a.rank}});
+
             inner_array["relevance"] = values_array;
         }
 
-        requests_array["request00" + std::to_string(i + 1)] = inner_array;
+        std::stringstream ss;
+        ss << "request" << std::setw(3) << std::setfill('0') << (i + 1);
+        requests_array[ss.str()] = inner_array;
     }
     answers_json["answers"] = requests_array;
 

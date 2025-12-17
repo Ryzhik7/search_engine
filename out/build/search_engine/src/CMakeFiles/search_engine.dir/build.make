@@ -86,70 +86,20 @@ src/CMakeFiles/search_engine.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/search_engine.dir/main.cpp.s"
 	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine\src && C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\develop\skillbox-projects\search_engine\src\main.cpp -o CMakeFiles\search_engine.dir\main.cpp.s
 
-src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.obj: src/CMakeFiles/search_engine.dir/flags.make
-src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.obj: src/CMakeFiles/search_engine.dir/includes_CXX.rsp
-src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.obj: C:/develop/skillbox-projects/search_engine/src/ConverterJSON.cpp
-src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.obj: src/CMakeFiles/search_engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\develop\skillbox-projects\search_engine\out\build\search_engine\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.obj"
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine\src && C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.obj -MF CMakeFiles\search_engine.dir\ConverterJSON.cpp.obj.d -o CMakeFiles\search_engine.dir\ConverterJSON.cpp.obj -c C:\develop\skillbox-projects\search_engine\src\ConverterJSON.cpp
-
-src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/search_engine.dir/ConverterJSON.cpp.i"
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine\src && C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\develop\skillbox-projects\search_engine\src\ConverterJSON.cpp > CMakeFiles\search_engine.dir\ConverterJSON.cpp.i
-
-src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/search_engine.dir/ConverterJSON.cpp.s"
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine\src && C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\develop\skillbox-projects\search_engine\src\ConverterJSON.cpp -o CMakeFiles\search_engine.dir\ConverterJSON.cpp.s
-
-src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.obj: src/CMakeFiles/search_engine.dir/flags.make
-src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.obj: src/CMakeFiles/search_engine.dir/includes_CXX.rsp
-src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.obj: C:/develop/skillbox-projects/search_engine/src/InvertedIndex.cpp
-src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.obj: src/CMakeFiles/search_engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\develop\skillbox-projects\search_engine\out\build\search_engine\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.obj"
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine\src && C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.obj -MF CMakeFiles\search_engine.dir\InvertedIndex.cpp.obj.d -o CMakeFiles\search_engine.dir\InvertedIndex.cpp.obj -c C:\develop\skillbox-projects\search_engine\src\InvertedIndex.cpp
-
-src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/search_engine.dir/InvertedIndex.cpp.i"
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine\src && C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\develop\skillbox-projects\search_engine\src\InvertedIndex.cpp > CMakeFiles\search_engine.dir\InvertedIndex.cpp.i
-
-src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/search_engine.dir/InvertedIndex.cpp.s"
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine\src && C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\develop\skillbox-projects\search_engine\src\InvertedIndex.cpp -o CMakeFiles\search_engine.dir\InvertedIndex.cpp.s
-
-src/CMakeFiles/search_engine.dir/SearchServer.cpp.obj: src/CMakeFiles/search_engine.dir/flags.make
-src/CMakeFiles/search_engine.dir/SearchServer.cpp.obj: src/CMakeFiles/search_engine.dir/includes_CXX.rsp
-src/CMakeFiles/search_engine.dir/SearchServer.cpp.obj: C:/develop/skillbox-projects/search_engine/src/SearchServer.cpp
-src/CMakeFiles/search_engine.dir/SearchServer.cpp.obj: src/CMakeFiles/search_engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\develop\skillbox-projects\search_engine\out\build\search_engine\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object src/CMakeFiles/search_engine.dir/SearchServer.cpp.obj"
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine\src && C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/search_engine.dir/SearchServer.cpp.obj -MF CMakeFiles\search_engine.dir\SearchServer.cpp.obj.d -o CMakeFiles\search_engine.dir\SearchServer.cpp.obj -c C:\develop\skillbox-projects\search_engine\src\SearchServer.cpp
-
-src/CMakeFiles/search_engine.dir/SearchServer.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/search_engine.dir/SearchServer.cpp.i"
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine\src && C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\develop\skillbox-projects\search_engine\src\SearchServer.cpp > CMakeFiles\search_engine.dir\SearchServer.cpp.i
-
-src/CMakeFiles/search_engine.dir/SearchServer.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/search_engine.dir/SearchServer.cpp.s"
-	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine\src && C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\develop\skillbox-projects\search_engine\src\SearchServer.cpp -o CMakeFiles\search_engine.dir\SearchServer.cpp.s
-
 # Object files for target search_engine
 search_engine_OBJECTS = \
-"CMakeFiles/search_engine.dir/main.cpp.obj" \
-"CMakeFiles/search_engine.dir/ConverterJSON.cpp.obj" \
-"CMakeFiles/search_engine.dir/InvertedIndex.cpp.obj" \
-"CMakeFiles/search_engine.dir/SearchServer.cpp.obj"
+"CMakeFiles/search_engine.dir/main.cpp.obj"
 
 # External object files for target search_engine
 search_engine_EXTERNAL_OBJECTS =
 
 search_engine.exe: src/CMakeFiles/search_engine.dir/main.cpp.obj
-search_engine.exe: src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.obj
-search_engine.exe: src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.obj
-search_engine.exe: src/CMakeFiles/search_engine.dir/SearchServer.cpp.obj
 search_engine.exe: src/CMakeFiles/search_engine.dir/build.make
+search_engine.exe: src/libsearch_engine_lib.a
 search_engine.exe: src/CMakeFiles/search_engine.dir/linkLibs.rsp
 search_engine.exe: src/CMakeFiles/search_engine.dir/objects1.rsp
 search_engine.exe: src/CMakeFiles/search_engine.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\develop\skillbox-projects\search_engine\out\build\search_engine\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable ..\search_engine.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\develop\skillbox-projects\search_engine\out\build\search_engine\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable ..\search_engine.exe"
 	cd /d C:\develop\skillbox-projects\search_engine\out\build\search_engine\src && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\search_engine.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -16,5 +16,5 @@ public:
     void putAnswers(std::vector<std::vector<RelativeIndex>> answers);
 
 private:
-    void checkJsonKey(const json &json_file, const std::string &key, const std::string &error_msg);
+    void checkJsonKey(const json &json_file, const std::string &key, const std::string &error_msg); // доп.функция для проверки документа на наличие поля
 };

@@ -1,1 +1,2 @@
-Unit tests help developers ensure that individual parts of a program work as intended.
+coffee tea coffee latte espresso cappuccino coffee latte espresso
+hot chocolate coffee cappuccino mocha latte tea

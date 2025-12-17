@@ -223,6 +223,19 @@ gtest_main/fast:
 .PHONY : gtest_main/fast
 
 #=============================================================================
+# Target rules for targets named search_engine_lib
+
+# Build rule for target.
+search_engine_lib: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 search_engine_lib
+.PHONY : search_engine_lib
+
+# fast build rule for target.
+search_engine_lib/fast:
+	$(MAKE) $(MAKESILENT) -f src\CMakeFiles\search_engine_lib.dir\build.make src/CMakeFiles/search_engine_lib.dir/build
+.PHONY : search_engine_lib/fast
+
+#=============================================================================
 # Target rules for targets named search_engine
 
 # Build rule for target.
@@ -266,6 +279,7 @@ help:
 	@echo ... gtest
 	@echo ... gtest_main
 	@echo ... search_engine
+	@echo ... search_engine_lib
 	@echo ... search_engine_tests
 .PHONY : help
 

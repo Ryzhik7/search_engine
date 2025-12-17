@@ -12,7 +12,7 @@ struct RelativeIndex
     }
 };
 
-struct WordInfo
+struct WordInfo // создал структуру, чтобы несколько раз не вызвать getWordCount
 {
     std::string word;
     size_t total_count;

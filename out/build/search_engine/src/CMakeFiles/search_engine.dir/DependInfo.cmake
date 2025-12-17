@@ -8,9 +8,6 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "C:/develop/skillbox-projects/search_engine/src/ConverterJSON.cpp" "src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.obj" "gcc" "src/CMakeFiles/search_engine.dir/ConverterJSON.cpp.obj.d"
-  "C:/develop/skillbox-projects/search_engine/src/InvertedIndex.cpp" "src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.obj" "gcc" "src/CMakeFiles/search_engine.dir/InvertedIndex.cpp.obj.d"
-  "C:/develop/skillbox-projects/search_engine/src/SearchServer.cpp" "src/CMakeFiles/search_engine.dir/SearchServer.cpp.obj" "gcc" "src/CMakeFiles/search_engine.dir/SearchServer.cpp.obj.d"
   "C:/develop/skillbox-projects/search_engine/src/main.cpp" "src/CMakeFiles/search_engine.dir/main.cpp.obj" "gcc" "src/CMakeFiles/search_engine.dir/main.cpp.obj.d"
   )
 

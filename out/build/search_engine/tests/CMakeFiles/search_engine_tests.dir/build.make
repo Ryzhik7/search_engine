@@ -95,6 +95,7 @@ search_engine_tests_EXTERNAL_OBJECTS =
 
 tests/search_engine_tests.exe: tests/CMakeFiles/search_engine_tests.dir/test_sample.cpp.obj
 tests/search_engine_tests.exe: tests/CMakeFiles/search_engine_tests.dir/build.make
+tests/search_engine_tests.exe: src/libsearch_engine_lib.a
 tests/search_engine_tests.exe: lib/libgtest_main.a
 tests/search_engine_tests.exe: lib/libgtest.a
 tests/search_engine_tests.exe: tests/CMakeFiles/search_engine_tests.dir/linkLibs.rsp

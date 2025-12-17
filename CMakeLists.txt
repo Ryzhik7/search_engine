@@ -19,6 +19,7 @@ enable_testing()
 add_subdirectory(src)
 add_subdirectory(tests)
 
+# Копирую runtime-файлы в каталог сборки
 file(COPY ${CMAKE_SOURCE_DIR}/config.json DESTINATION ${CMAKE_BINARY_DIR})
 file(COPY ${CMAKE_SOURCE_DIR}/requests.json DESTINATION ${CMAKE_BINARY_DIR})
 file(COPY ${CMAKE_SOURCE_DIR}/resources DESTINATION ${CMAKE_BINARY_DIR})
